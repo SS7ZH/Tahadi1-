@@ -188,7 +188,9 @@ tahadi/
 ├── render.yaml
 └── docker-compose.yml
 ```
-=======
+
+---
+
 # Tahadi — تحدي
 
 Tahadi (تحدي, "challenge") is an Arabic-first team of AI agents that helps fitness
@@ -323,4 +325,3 @@ and acceptance criteria. Commit raw AI output separately from human fixes. See
 
 See `CHARTER.md` / `AI_USE_DISCLOSURE.md` for data and licensing statements.
 Synthetic data only; no real personal data.
->>>>>>> 008c78e606aa9c612b933c56166c30693d491d96
