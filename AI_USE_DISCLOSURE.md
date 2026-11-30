@@ -70,7 +70,15 @@ Each AI-influenced change is traced by commit.
 * **Licensing of generated output:** *(e.g. owned by the team, MIT, unlicensed — state what applies)*
 * **External code/model licensing:** *(list any libraries/models and their licenses)*
 
-## 7. Individual ownership statement
+## 7. DevAI Desktop
+
+We used DevAI Desktop to design the three AI agents in Tahadi: Intake, Progress
+Analyst and Coach Assistant. DevAI also helped us write some of the agents' prompts.
+We exported the prompts into `backend/app/agents/prompts/`, read them ourselves and
+changed them where needed. The agents now run on the Claude API with these prompts
+(see ADR-0010).
+
+## 8. Individual ownership statement
 
 Each team member must sign that they understand the AI use and stand by the
 disclosure. Copy the block per member.
