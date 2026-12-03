@@ -1,7 +1,6 @@
-"""Agent 1 - Intake. Turns messages in a player's Telegram group into data (ADR-0011).
+"""Agent 1 - Intake. Turns a player's messages to the bot (private chat) into data (ADR-0012).
 
-Each player has a group (bot + player + coach). For every text message:
-* from the coach        -> not processed as data; answers the player's open Telegram questions
+Spec: docs/specs/agents/SPEC-agent-1-intake.md. For every text message:
 * profile step active   -> the answer is saved to the profile (age, height, goal), next question asked
 * a measurement         -> saved as a measurement session (regex first, agent fallback)
 * anything else         -> saved as a question for the coach; the caller drafts an AI reply for approval
