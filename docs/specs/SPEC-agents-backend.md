@@ -1,5 +1,7 @@
 # SPEC-agents-backend — Agent backend (intake, analyst, coach assistant)
 
+> **Superseded:** each agent now has its own spec in [`agents/`](agents/README.md) (five agents). This file describes the first demo endpoints and is kept for history.
+
 > Intent defined by the team (Saeed Alzahrani) before implementation, per `RULES.md` §1.
 > Decisions behind it: `ADR-0007`, `ADR-0008`.
 
